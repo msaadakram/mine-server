@@ -1,0 +1,14 @@
+{
+  "name": "mining-proxy",
+  "version": "1.0.0",
+  "description": "WebSocket mining proxy — routes stratum traffic through HTTPS, deployed on Vercel",
+  "main": "api/server.js",
+  "scripts": {
+    "start": "node standalone.js",
+    "vercel-build": "echo Build complete"
+  },
+  "dependencies": {
+    "ws": "^8.16.0",
+    "dotenv": "^16.4.0"
+  }
+}
